@@ -152,7 +152,7 @@ const Passwords = () => {
                     </div>
                 </div>
 
-                <div className="font-bold text-center text-base sm:text-lg">
+                <div className="font-bold text-center text-gray-600 text-base sm:text-lg">
                     Your Own Password Manager
                 </div>
 
@@ -224,7 +224,7 @@ const Passwords = () => {
 
             {/* Password List Section */}
             <div className="w-full py-8 px-4 sm:px-8 bg-white">
-                <h2 className="text-xl font-bold text-center">
+                <h2 className="text-xl font-bold text-center text-gray-600">
                     Your <span className="text-red-500">Passwords</span>
                 </h2>
 
@@ -242,7 +242,7 @@ const Passwords = () => {
                                 </div>
 
                                 <div className="flex sm:flex-row flex-col justify-between gap-x-2">
-                                    <div className="font-bold">Website Url:</div>
+                                    <div className="font-bold text-gray-800">Website Url:</div>
                                     <a
                                         href={`https://${item.webUrl}`}
                                         target="_blank"
@@ -253,7 +253,7 @@ const Passwords = () => {
                                 </div>
 
                                 <div className="flex justify-between gap-x-2">
-                                    <div className="font-bold">Username:</div>
+                                    <div className="font-bold text-gray-800">Username:</div>
                                     <div className="text-slate-700 font-bold flex gap-x-2 items-center break-words">
                                         <span
                                             onClick={() => handleCopy(item.userName)}
@@ -266,7 +266,7 @@ const Passwords = () => {
                                 </div>
 
                                 <div className="flex justify-between gap-x-2">
-                                    <div className="font-bold">Password:</div>
+                                    <div className="font-bold text-gray-800">Password:</div>
                                     <div className="text-slate-700 font-medium flex items-center gap-x-2">
                                         <span
                                             onClick={() => handleCopy(item.passWord)}
@@ -279,7 +279,7 @@ const Passwords = () => {
                                 </div>
 
                                 <div className="flex justify-between items-center gap-x-2">
-                                    <div className="font-bold">Actions:</div>
+                                    <div className="font-bold text-gray-800">Actions:</div>
                                     <div className="inline-flex items-center rounded-md shadow-sm">
                                         <button
                                             onClick={() => {

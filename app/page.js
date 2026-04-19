@@ -22,17 +22,17 @@ export default function Home() {
 
           <div className="lg:w-[20vw] w-full flex flex-col gap-y-3 justify-center items-center p-4 border-4 border-red-500 text-center">
             <Image unoptimized width={70} height={70} src="/file-gif.gif" alt="icon1" />
-            <div className="font-bold">Store personal information</div>
+            <div className="font-bold text-gray-500">Store personal information</div>
             <p className="text-sm text-center text-gray-800">Consider your most valuable documents - passport, credit cards, social security, etc. With KeepKey, you can create a Secure Note for each and store all the relevant information.</p>
           </div>
           <div className="lg:w-[20vw] w-full flex flex-col gap-y-3 justify-center items-center p-4 border-4 border-red-500 text-center">
             <Image unoptimized width={70} height={70} src="/form.gif" alt="icon2" />
-            <div className="font-bold">Fill in online forms</div>
+            <div className="font-bold  text-gray-500">Fill in online forms</div>
             <p className="text-sm text-center text-gray-800">No need to enter your address or credit card information every time you take a purchase. All of this can be securely stored in KeepKey and filled in with one click.</p>
           </div>
           <div className="lg:w-[20vw] w-full flex flex-col gap-y-3 justify-center items-center p-4 border-4 border-red-500 text-center">
             <Image unoptimized width={70} height={70} src="/lock.gif" alt="icon3"  />
-            <div className="font-bold">Share passwords</div>
+            <div className="font-bold text-gray-500">Share passwords</div>
             <p className="text-sm text-center text-gray-800">If others need access to your accounts, share login information securely through KeepKey either with your team at work or with your family at home.</p>
           </div>
         </div>

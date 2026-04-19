@@ -27,7 +27,7 @@ const Navbar = () => {
             <div className='bg-white flex items-center justify-between py-3 px-6 sm:px-12'>
                 <Link href={'/'} className='text-2xl font-bold flex items-center'><div><span className='text-black'>Keep</span><span className='text-red-500'>Key</span></div><div><Image unoptimized height={35} width={35} src="/logo.gif" alt="logo" /></div></Link>
                 {!session && pathName !== '/login' && <div className='lg:block hidden'>
-                    <ul className='flex items-center gap-x-8 font-bold'>
+                    <ul className='flex items-center gap-x-8 font-bold text-gray-600'>
                         <li className='cursor-pointer hover:scale-105'>How it works</li>
                         <li className='cursor-pointer hover:scale-105'>Personal</li>
                         <li className='cursor-pointer hover:scale-105'>Business</li>

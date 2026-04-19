@@ -39,7 +39,7 @@ const page = () => {
             <Image unoptimized width={35} height={35} src="/logo.gif" alt="Logo" />
           </div>
 
-          <h2 className='text-center font-bold text-lg mt-4'>Sign in to KeepKey</h2>
+          <h2 className='text-center text-gray-700 font-bold text-lg mt-4'>Sign in to KeepKey</h2>
           <p className='text-center text-sm mt-2 font-bold text-gray-600'>Welcome back! Please sign in to continue</p>
 
           <div className='flex flex-col items-center gap-y-3 mt-10'>
